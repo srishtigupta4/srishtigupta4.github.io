@@ -49,3 +49,39 @@ Your GitHub username is **srishtigupta4**.
 3. Click **Add file → Upload files**, then drag in everything from this package: `index.html`, `research.html`, `teaching.html`, `cv.html`, `personal.html`, `contact.html`, `README.md`, and the whole `assets` folder (including `assets/images` and `assets/papers` as subfolders — check the file list GitHub shows before committing to make sure it says `assets/images/...` and not just flat filenames).
 4. Commit. If Pages was already turned on from before, it redeploys automatically within a minute or two. If not: **Settings → Pages**, Source: "Deploy from a branch," branch **main**, folder **/ (root)**.
 5. Visit `https://srishtigupta4.github.io` to see it live.
+
+## Visitor tracking (GoatCounter)
+
+Every page loads `assets/track.js`, which sends each visit to **GoatCounter**, a free visit counter for personal sites. It uses no cookies, so the site doesn't need a cookie banner. Your stats page will be **https://srishtigupta.goatcounter.com**.
+
+### One-time setup (about 5 minutes)
+
+1. Go to [goatcounter.com](https://www.goatcounter.com) and click **Sign up**.
+2. For **Code**, enter `srishtigupta`. (If that's taken, pick another, then open `assets/track.js` and change `srishtigupta` on the `GOATCOUNTER_CODE` line to match. That is the only edit needed.)
+3. Enter your email and a password, then confirm the email.
+4. Upload `assets/track.js` and the six updated `.html` pages to your GitHub repo, the same way as before (Add file → Upload files; GitHub replaces the files with the same names).
+5. Visit your site once from your phone. Within a minute it should appear on your GoatCounter page.
+6. Optional: to stop counting your own visits, open GoatCounter **Settings** → **Ignore IPs** and click **Add your current IP**. Do this on each network you use, such as home and campus.
+
+### What you'll see
+
+- **Pages**: how many visits each page got (Home, Research, CV...), by day.
+- **Referrers**: where people came from (Google, LinkedIn, a university website, or one of your tagged links; see below).
+- **Locations**: country and usually the region or state.
+- **Browsers, systems, screen sizes**: whether people used a phone or a laptop, for example.
+- **Events**: `Downloaded CV`, `Opened paper: ...` (which papers people opened), `Clicked email address`, and `Outbound link: ...` (for example, clicks through to arXiv).
+
+What it can **not** show is *who* a visitor is. No tool like this can give you names or email addresses. Some people's ad blockers also block counters, so treat the numbers as a minimum.
+
+### Tagged links: see which application led to a visit
+
+Add `?ref=` plus a short label to the link you put in each application:
+
+| Where you put the link | Link to use |
+|---|---|
+| Bucknell cover letter | `https://srishtigupta4.github.io/?ref=bucknell` |
+| UW Bothell CV | `https://srishtigupta4.github.io/?ref=uwbothell` |
+| Email signature | `https://srishtigupta4.github.io/?ref=email` |
+| LinkedIn profile | `https://srishtigupta4.github.io/?ref=linkedin` |
+
+The page looks exactly the same to the visitor. In GoatCounter, the visit appears under **Referrers** as `link: bucknell`, so a burst of `link: uwbothell` visits plus a `Downloaded CV` the same afternoon is a good sign someone on that committee is reading. Use letters and numbers only in the label, no spaces.
